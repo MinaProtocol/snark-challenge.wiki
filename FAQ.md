@@ -5,7 +5,7 @@ There's a button at the bottom of the [Coinlist page](https://coinlist.co/build/
 
 #### Q: Why do I need to specify a docker image?
 
-We run the code submissions in a restricted docker environment no network access. (for security)  We also need to support a wide variety of development environments and library choices.  (solutions might choose to use Rust or Haskell or Go or Fortran) We obviously can't build a custom environment to compile and run everyone's code so we ask that YOU help with that by preparing a Docker image that meets your development needs.  If you need help understanding how to create a Docker image, check out the [Dockerfile](https://github.com/CodaProtocol/snark-challenge/blob/master/Dockerfile) we use to build our reference Docker image.
+We run the code submissions in a restricted docker environment with no network access. (for security)  We also need to support a wide variety of development environments and library choices.  (solutions might choose to use Rust or Haskell or Go or Fortran) We obviously can't build a custom environment to compile and run everyone's code so we ask that YOU help with that by preparing a Docker image that meets your development needs.  If you need help understanding how to create a Docker image, check out the [Dockerfile](https://github.com/CodaProtocol/snark-challenge/blob/master/Dockerfile) we use to build our reference Docker image.
 
 We also provide tested Docker images from CUDA and OpenCL that we have successfully run GPU code in -- they can be a good starting point.
 
