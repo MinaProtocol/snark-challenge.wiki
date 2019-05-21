@@ -3,6 +3,10 @@
 There's a button at the bottom of the [Coinlist page](https://coinlist.co/build/coda/application
 ) where you can Submit solutions to our system for checking.
 
+#### Q: Why do I need a docker image?
+
+We run the code submissions in a restricted docker environment no network access. (for security)  We also need to support a wide variety of development environments and library choices.  (solutions might choose to use Rust or Haskell or Go or Fortran) We obviously can't build a custom environment to compile and run everyone's code so we ask that YOU help with that by preparing a Docker image that meets your development needs.  If you need help understanding how to create a Docker image, check out the [Dockerfile](https://github.com/CodaProtocol/snark-challenge/blob/master/Dockerfile) we use to build our reference Docker image.
+
 #### Q: Does my submission need to be open source?
 
 Yes, all submissions must match the [Apache 2.0](https://github.com/CodaProtocol/coda/blob/master/LICENSE) used for other Coda code.
