@@ -22,5 +22,11 @@ We are platform agnostic. We welcome solutions on both platforms. Please be awar
 Yes.  [Snarkette](https://github.com/o1-labs/snarkette) -- our current pure ocaml/javascript groth verifier can take several seconds on modest desktop or mobile hardware. There's real room for improvement here too.
 
 
+#### Q: Is the challenge to optimize for a specific curve or any curve?
 
+Yes -- the main challenge is for (https://coinlist.co/build/coda/pages/mnt4753)[MNT4-753] and (https://coinlist.co/build/coda/pages/mnt6753)[MNT6-753] curves.
+
+#### Q: Roughly how many scalars are given to the prover in one call?
+
+Roughly 500,000 (10,000-1,000,000 is the realistic range)
 
