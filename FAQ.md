@@ -30,3 +30,6 @@ Yes -- the main challenge is for [MNT4-753](https://coinlist.co/build/coda/pages
 
 Roughly 500,000 (10,000-1,000,000 is the realistic range)
 
+#### Q: Is the challenge for CPU and GPU only? No FPGA?
+Correct.  While there may be later interest in FPGA, CPU and GPU speed ups on fairly common hardware are our preferred target currently.
+
