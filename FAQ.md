@@ -24,7 +24,7 @@ Yes.  [Snarkette](https://github.com/o1-labs/snarkette) -- our current pure ocam
 
 #### Q: Is the challenge to optimize for a specific curve or any curve?
 
-Yes -- the main challenge is for (https://coinlist.co/build/coda/pages/mnt4753)[MNT4-753] and (https://coinlist.co/build/coda/pages/mnt6753)[MNT6-753] curves.
+Yes -- the main challenge is for [MNT4-753](https://coinlist.co/build/coda/pages/mnt4753) and [MNT6-753](https://coinlist.co/build/coda/pages/mnt6753) curves.
 
 #### Q: Roughly how many scalars are given to the prover in one call?
 
