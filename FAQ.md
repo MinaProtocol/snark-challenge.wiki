@@ -33,3 +33,5 @@ Roughly 500,000 (10,000-1,000,000 is the realistic range)
 #### Q: Is the challenge for CPU and GPU only? No FPGA?
 Correct.  While there may be later interest in FPGA, CPU and GPU speed ups on fairly common hardware are our preferred target currently.
 
+#### Q: Are modern CPU instructions ok to use?
+Yes. Check our [target hardware platform](https://github.com/CodaProtocol/snark-challenge/blob/master/descriptions/testing_platform.markdown). The CPU is an [i9-9900K](https://en.wikichip.org/wiki/intel/core_i9/i9-9900k), which is a high-end desktop class CPU. (Note that it seem this CPU DOES NOT support [AVX-512](https://en.wikipedia.org/wiki/AVX-512).)
